@@ -9,7 +9,7 @@
 
 [![My Skills](https://skillicons.dev/icons?i=python,rust,ruby&theme=dark)](https://skillicons.dev)
 
-<h3>And i use this AIs sometimes btw</h3>
+<h3>And i use this AIs sometimes btw:</h3>
 
 [![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://gemini.google.com)
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai)
