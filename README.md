@@ -8,3 +8,7 @@
 <h3>I'm learning right now:</h3>
 
 [![My Skills](https://skillicons.dev/icons?i=python,rust,ruby&theme=dark)](https://skillicons.dev)
+
+<h3>AI/ML tools I'm exploring:</h3>
+
+[![AI/ML Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark)](https://skillicons.dev)
