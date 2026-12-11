@@ -11,6 +11,4 @@
 
 <h3>And i use this AIs sometimes btw:</h3>
 
-[![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://gemini.google.com)
-[![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai)
-[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://chat.deepseek.com)
+<p><a href="https://gemini.google.com"><img src="./assets/ai/gemini.svg" width="48" height="48" alt="Gemini"></a> <a href="https://claude.ai"><img src="./assets/ai/claude.svg" width="48" height="48" alt="Claude"></a> <a href="https://chat.deepseek.com"><img src="./assets/ai/deepseek.svg" width="48" height="48" alt="DeepSeek"></a></p>
