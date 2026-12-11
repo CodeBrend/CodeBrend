@@ -9,6 +9,8 @@
 
 [![My Skills](https://skillicons.dev/icons?i=python,rust,ruby&theme=dark)](https://skillicons.dev)
 
-<h3>And i use this AIs sometimes btw:</h3>
+<h3>And i use this AIs sometimes btw</h3>
 
-[![AI/ML Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark)](https://skillicons.dev)
+[![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://gemini.google.com)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai)
+[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://chat.deepseek.com)
